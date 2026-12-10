@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Azure App Service Flask Lab</title>
+</head>
+<body>
+  <h1>Flask Web Application Deployed via GitHub Actions</h1>
+  <p>Environment: <strong>{{ env_name }}</strong></p>
+  <ul>
+    {% for post in posts %}
+      <li><strong>{{ post.title }}</strong>: {{ post.summary }}</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
